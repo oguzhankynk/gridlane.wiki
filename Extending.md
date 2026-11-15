@@ -41,4 +41,4 @@ pairring carries byte strings. The wireforge adapter in gridlane is a few lines 
 
 ### Note on unframed message transports
 
-pairring delivers whole messages, so the wireforge interface uses `framing: none`: one receive is one message. gridlane instantiates the link through `glue::MessageLink`, which gives the receive buffer one byte more than the largest message, because wireforge 0.5.0 drops a message of exactly the largest size together with the one behind it ([wireforge#45](https://github.com/oguzhankynk/wireforge/issues/45)).
+pairring delivers whole messages, so the wireforge interface uses `framing: none`: one receive is one message, and the generated `Link` is used as it is. This needs wireforge 0.5.1 or later, where an unframed link keeps a message of exactly the largest size on a message transport ([wireforge#45](https://github.com/oguzhankynk/wireforge/issues/45)).

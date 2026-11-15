@@ -9,7 +9,7 @@ git clone https://github.com/oguzhankynk/gridlane.git && cd gridlane
 cmake --preset debug && cmake --build --preset debug && ctest --preset debug
 ```
 
-The layers are fetched at their tagged releases (pushseg `v0.1.0`, pairring `v0.1.0`, wireforge `v0.5.0`). To work on a layer at the same time, point CMake at your checkout:
+The layers are fetched at their tagged releases (pushseg `v0.1.0`, pairring `v0.1.0`, wireforge `v0.5.1`). To work on a layer at the same time, point CMake at your checkout:
 
 ```bash
 cmake --preset debug -DFETCHCONTENT_SOURCE_DIR_PUSHSEG=../pushseg \
@@ -37,7 +37,7 @@ Options of `run_local.sh`: `--width`, `--height`, `--steps`, `--every` (snapshot
 ## Change the control messages
 
 ```bash
-pip install wireforge==0.5.0
+pip install wireforge==0.5.1
 # edit model/project.yaml
 scripts/regenerate.sh
 ```
